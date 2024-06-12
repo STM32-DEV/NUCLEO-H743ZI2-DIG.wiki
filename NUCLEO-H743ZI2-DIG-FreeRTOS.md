@@ -9,3 +9,4 @@
     - USE_NEWLIB_REENTRANT: Enabled
 
 # Code
+https://github.com/STM32-DEV/NUCLEO-H743ZI2-DIG/blob/ccdfdb031a1985ab98b889c98418a9f02e7edc20/NUCLEO-H743ZI2-DIG-FreeRTOS/Core/Src/freertos.c#L114-L124
