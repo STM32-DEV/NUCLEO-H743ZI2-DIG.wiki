@@ -10,10 +10,17 @@ Initialize all peripherals with their default Mode? NO
 - System Core / RCC
   - High Speed Clock (HSE): BYPASS Clock Source
   - Low Speed Clock (LSE): Crystal/Ceramic Resonator
+- System Core / CORTEX_M7
+  - Speculation default mode Settings / Speculation default mode: Enabled
+  - Cortex Interface Settings / CPU ICache, CPU DCache: Enabled
 - Connectivity / USART3
   - Mode: Asynchronous
 - Connectivity / ETH
   - Mode: RMII
+- Connectivity / USB_OTG_FS
+  - Mode: Device Only
+  - Activate VBUS: VBUS sensing
+  - Activate SOF: Checked
 - Trace and Debug / DEBUG
   - Debug: Serial Wire
 
