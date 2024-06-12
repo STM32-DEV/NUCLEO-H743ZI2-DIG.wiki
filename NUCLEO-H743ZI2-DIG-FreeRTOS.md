@@ -10,3 +10,16 @@
 
 # Code
 https://github.com/STM32-DEV/NUCLEO-H743ZI2-DIG/blob/ccdfdb031a1985ab98b889c98418a9f02e7edc20/NUCLEO-H743ZI2-DIG-FreeRTOS/Core/Src/freertos.c#L114-L124
+```C
+void StartDefaultTask(void *argument)
+{
+	/* USER CODE BEGIN StartDefaultTask */
+	/* Infinite loop */
+	for(;;)
+	{
+		HAL_GPIO_TogglePin(LD1_GPIO_Port, LD1_Pin);
+		osDelay(100);
+	}
+	/* USER CODE END StartDefaultTask */
+}
+```
