@@ -24,4 +24,8 @@ void StartDefaultTask(void *argument)
 }
 ```
 
-portUSING_MPU_WRAPPERS 
+mpu_wrappers.h 
+portUSING_MPU_WRAPPERS (FreeRTOSConfig.h)
+
+stm32_lock.h
+#define STM32_LOCK_MAX_NESTED_LEVELS 4 /**< Max nesting level of interrupts */
