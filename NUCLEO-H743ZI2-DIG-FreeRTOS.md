@@ -7,3 +7,5 @@
     - TOTAL_HEAP_SIZE: 32768 /* 32KB *?
   - Advanced settings
     - USE_NEWLIB_REENTRANT: Enabled
+
+# Code
