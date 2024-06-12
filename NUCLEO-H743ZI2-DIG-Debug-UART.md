@@ -11,6 +11,7 @@
   - USART: ENABLE
 
 # Code
-```
+```C
+stm32_lock.h
 #define STM32_LOCK_MAX_NESTED_LEVELS 4 /**< Max nesting level of interrupts */
 ```
