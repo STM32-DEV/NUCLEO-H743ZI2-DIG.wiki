@@ -25,7 +25,31 @@ Initialize all peripherals with their default Mode? NO
   - Debug: Serial Wire
 
 Clock configuration Dialog: NO
+(8Mhz)
+- PLL Source Mux: HSE
+- PLL1
+  - DIVM1: /4
+  - DIVN1: x480
+  - DIVP1: /2 (480Mhz)
+  - DIVQ1: /4 (240MHz)
+  - DIVR1: /10 (96MHz)
+- PLL2
+  - DIVM2: /8
+  - DIVN2: x480
+  - DIVQ2: /5 (96MHz)
+- PLL3
+  - DIVM3: /8
+  - DIVN3: x480
+  - DIVQ3: /10 (48Mhz)
+- System Clock Mux: PLLCLK
+  - SYSCLK: 480MHz
+- HPRE Prescalar: /2 (240HMz)
+  - D1PRE: /2 PCLK3
+  - D2PRE1: /2 PCLK1
+  - D2PRE2: /2 PCLK2
+  - D3PRE: /2 PCLK4
 
+(25Mhz)
 - PLL Source Mux: HSE
 - PLL1
   - DIVM1: /10
@@ -33,13 +57,13 @@ Clock configuration Dialog: NO
   - DIVP1: /2 (480Mhz)
   - DIVR1: /10 (96MHz)
 - PLL2
-  - DIVM1: /25
-  - DIVN1: x480
+  - DIVM2: /25
+  - DIVN2: x480
   - DIVQ2: /5 (96MHz)
 - PLL3
-  - DIVM1: /10
-  - DIVN1: x384
-  - DIVP1: /2
+  - DIVM3: /10
+  - DIVN3: x384
+  - DIVP3: /2
 - System Clock Mux: PLLCLK
   - SYSCLK: 480MHz
 - HPRE Prescalar: /2 (240HMz)
