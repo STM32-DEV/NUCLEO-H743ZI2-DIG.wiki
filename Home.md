@@ -7,6 +7,7 @@ Click -> Next
 project NUCLEO-H743ZI2-DIG-BASE -> Next -> Finish
 Initialize all peripherals with their default Mode? NO
 
+# Pinout & Configuration
 - System Core / RCC
   - High Speed Clock (HSE): BYPASS Clock Source
   - Low Speed Clock (LSE): Crystal/Ceramic Resonator
@@ -48,5 +49,7 @@ Clock configuration Dialog: NO
   - D2PRE2: /2 PCLK2
   - D3PRE: /2 PCLK4
 
-
+# Project Manager
+- Code Generator / Generate peripheral initialization as a pair of '.c/.h' files per peripheral: Checked
+- Advanced Settings / MX_USART3_UART_Init: Move up
 
