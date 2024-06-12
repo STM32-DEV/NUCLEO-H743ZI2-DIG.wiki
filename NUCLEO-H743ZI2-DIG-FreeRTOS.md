@@ -23,3 +23,5 @@ void StartDefaultTask(void *argument)
 	/* USER CODE END StartDefaultTask */
 }
 ```
+
+portUSING_MPU_WRAPPERS 
